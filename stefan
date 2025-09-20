@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valorant Community</title>
+  <style>
+    /* Osnovni stil za telo */
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: radial-gradient(circle at center, #1a1a1a, #000000);
+      overflow: hidden;
+      font-family: 'Orbitron', sans-serif;
+    }
+
+    /* Animirane linije */
+    .lines {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      top: 0;
+      left: 0;
+      z-index: 0;
+    }
+
+    .line {
+      position: absolute;
+      width: 2px;
+      height: 100%;
+      background: rgba(255, 70, 85, 0.2);
+      animation: move 6s linear infinite;
+    }
+
+    .line:nth-child(1) { left: 20%; animation-delay: 0s; }
+    .line:nth-child(2) { left: 40%; animation-delay: 2s; }
+    .line:nth-child(3) { left: 60%; animation-delay: 4s; }
+    .line:nth-child(4) { left: 80%; animation-delay: 1s; }
+
+    @keyframes move {
+      from { transform: translateY(-100%); }
+      to { transform: translateY(100%); }
+    }
+
+    /* Naslov */
+    h1 {
+      font-size: 4em;
+      color: #ff4655;
+      text-transform: uppercase;
+      letter-spacing: 6px;
+      text-shadow: 
+        0 0 4px rgba(255, 70, 85, 0.5),
+        0 0 8px rgba(255, 70, 85, 0.4),
+        0 0 12px rgba(255, 70, 85, 0.3);
+      margin-bottom: 30px;
+      z-index: 1;
+    }
+
+    /* Dugme */
+    .btn {
+      padding: 15px 40px;
+      font-size: 1.2em;
+      text-transform: uppercase;
+      font-weight: bold;
+      border: 2px solid #ff4655;
+      border-radius: 12px;
+      color: white;
+      background: rgba(255, 70, 85, 0.1);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      box-shadow: 0 0 8px rgba(255, 70, 85, 0.5);
+      z-index: 1;
+    }
+
+    .btn:hover {
+      background: #ff4655;
+      color: black;
+      box-shadow: 0 0 20px rgba(255, 70, 85, 0.8);
+    }
+
+    /* Footer */
+    .footer {
+      position: absolute;
+      bottom: 20px;
+      text-align: center;
+      color: #bbb;
+      font-size: 0.9em;
+      text-shadow: 0 0 2px rgba(200, 200, 200, 0.2);
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+  <!-- Animacija linija -->
+  <div class="lines">
+    <div class="line"></div>
+    <div class="line"></div>
+    <div class="line"></div>
+    <div class="line"></div>
+  </div>
+
+  <!-- Naslov -->
+  <h1>VALORANT COMMUNITY</h1>
+
+  <!-- Dugme -->
+  <a href="https://discord.gg/QEt9v8jzJk" target="_blank" class="btn">Join Discord</a>
+  
+  <!-- Footer -->
+  <div class="footer">
+    All rights reserved © Stefan Krstić <br>
+    Kontakt: kstefan273@gmail.com
+  </div>
+</body>
+</html>
